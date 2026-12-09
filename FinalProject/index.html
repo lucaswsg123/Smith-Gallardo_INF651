@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FHSU Student Resources</title>
+    <script src="student-resources.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">FHSU Resources</a></li>
+            <li><a href="action.html">Action Items</a></li>
+        </ul>
+    </nav>
+    <!-- Resource filters -->
+    <h2>Search or filter resources</h2>
+    <div id="search-container">
+        <input id="search" placeholder="Search">
+        <select name="searchby" id="searchby">
+            <option value="name">Search by Name</option>
+            <option value="description">Search by Description</option>
+        </select>
+    </div>
+    
+    <div id="filters">
+        Category:
+        <select name="category" id="categories" selected="all-categories">
+            <option value="all-categories">All Categories</option>
+        </select>
+        Location:
+        <select name="location" id="locations" selected="all-locations">
+            <option value="all-locations">All Locations</option>
+        </select>
+
+    </div>
+    <input type="checkbox" id="show-bookmarks" name="show-bookmarks">
+    <label for="show-bookmarks">Bookmarked</label>
+    <button type="button" id="clear-filters">Clear Filters</button>
+
+    <!-- Resource cards will display here -->
+    <div id="main-content"></div>
+
+</body>
+</html>

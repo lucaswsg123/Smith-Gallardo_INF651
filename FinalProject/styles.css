@@ -1,0 +1,15 @@
+.resourceCard {
+    width: 75%;
+    height: 125px;
+    border-style: solid;
+    padding: 10px;
+    margin: auto;
+}
+
+a:link, a:visited {
+    color: darkblue;
+}
+
+a:hover {
+    color:darkgoldenrod;
+}
